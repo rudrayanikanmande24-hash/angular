@@ -1,0 +1,28 @@
+
+
+<p>
+    This is product
+    <strong>{{product2Name}}</strong>
+    <strong>{{product2Id}}</strong>
+</p>
+
+<p class="alert alert-info">
+   Product is {{pro.name}} and Product Category {{pro.category}} and product price is {{pro.price}}.
+</p>
+
+<p class="alert alert-success">
+  Product is {{pro2.name}} 
+  <br> Product Category {{pro2.category}} 
+  <br>Poduct price is {{pro2.price}}.  
+</p>
+
+
+<ul class="list-group">
+    <li
+    *ngFor="let pro of product"
+     class="list-group-item">
+      Product is <strong>{{pro}}</strong>
+    </li>
+</ul>
+
+

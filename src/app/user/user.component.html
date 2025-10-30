@@ -1,0 +1,21 @@
+
+
+<p>
+    This is user 
+    <strong>{{userName}}</strong>
+    <strong>{{userId}}</strong>
+</p>
+
+
+<p class="alert alert-primary">
+    Hello there I'm {{user.fname}} {{user.lname}} {{user.nativeplace}} I am {{user.profile}}.
+</p>
+
+<ul class="list-group">
+    <li
+    *ngFor="let skill of skill2"
+     class="list-group-item">
+     I Love <strong>{{skill}}</strong>
+
+    </li>
+</ul>

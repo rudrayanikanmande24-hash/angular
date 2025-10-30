@@ -1,0 +1,18 @@
+
+<p>
+      This is product
+      <strong>{{userName}}</strong>
+      <strong>{{userId}}</strong>
+</p>
+
+<p class="alert alert-info">
+    Hello there I'm {{user2.fname}} {{user2.lname}} {{user2.nativeplace}} I am {{user2.profile}}
+</p>
+
+<ul class="list-group">
+    <li
+    *ngFor="let R of skill " 
+    class="list-group-item">
+    I Love <strong>{{R}}</strong>
+     </li>
+</ul>

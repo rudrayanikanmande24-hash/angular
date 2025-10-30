@@ -1,0 +1,26 @@
+
+<p>
+    <strong>{{eventName}}</strong>
+</p>
+
+<p class="alert alert-info">
+    dear {{event.guestName}}
+    <br>
+
+    You are cordially invited to attend **{{event.eventName}}** hosted by XYZ Tech Foundation.
+   <br> Date:{{event.eventDate}}
+   <br>Time:{{event.time}}
+   <br>Venue: {{event.venue}}
+
+   <br>For more information, contact us at {{event.contact}}or {{event.email}}.
+
+<br>We look forward to your presence!
+</p>
+
+<ul class="list-group">
+    <li
+    *ngFor="let eve of skills1"
+     class="list-group-item">
+     I Love <strong>{{eve}}</strong>
+    </li>
+</ul>

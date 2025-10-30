@@ -1,0 +1,25 @@
+
+<p class="alert alert-danger">
+    This is product 
+    <strong>{{productname}}</strong>
+ 
+</p>
+
+<p class="alert alert-warning">
+     Hello {{shipment.customerName}},<br>
+
+Your order **{{shipment.productName}}** (Order ID: {{shipment.orderId}}) has been shipped on 10 April 2025 via BlueDart.
+
+<br>Track your order here: {{shipment.trackingLink}}
+<br>Expected Delivery: {{shipment. shippedDate}}
+<br>Thank you for shopping with us!
+</p>
+
+
+<h2>{{ productname }}</h2>
+
+<ul class="list-group">
+  <li *ngFor="let tech of technologies"
+  class="list-group-item"
+  >{{ tech }}</li>
+</ul>
